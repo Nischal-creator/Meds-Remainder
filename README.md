@@ -1,9 +1,9 @@
-# Personal Medic (CS50 Final Project)
+# Meds Remainder (CS50 Final Project)
 
 #### Video Demo: <add your YouTube link here>
 #### Description
 
-Personal Medic is a full‑stack web app that helps users track daily medications, receive timely reminders with audio alerts, and view concise information about each medicine. It combines a React frontend, an Express/Node backend, and PostgreSQL for persistence. Real‑time notifications, a stacked reminder UI, and RxNav/OpenFDA integrations make it practical and informative.
+Meds Remainder is a full‑stack web app that helps users track daily medications, receive timely reminders with audio alerts, and view concise information about each medicine. It combines a React frontend, an Express/Node backend, and PostgreSQL for persistence. Real‑time notifications, a stacked reminder UI, and RxNav/OpenFDA integrations make it practical and informative.
 
 ## Features
 
@@ -142,4 +142,6 @@ Notes:
 - Push notifications (service workers) and email/SMS reminders.
 - Multi‑user roles and sharing with caregivers.
 
-# Personal-Mediic
+## AI used
+
+-Cursor( For bugs solving and formatting)
